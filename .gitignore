@@ -1,0 +1,24 @@
+# Seraphine Studio (concept project)
+
+## Slogan
+Softly, as you were.
+
+## Font
+- Heading: Cormorant Garamond (500, italic untuk logo)
+- Body & button: Inter (400, 500)
+
+## Warna
+- Cream  #F3EEE5 : background
+- Ink    #1F1D1A : teks
+- Moss   #5C6650 : aksen, footer
+- Clay   #B9795A : tombol CTA, teks di atasnya Ink
+
+## Sections
+1. Navbar: logo, Work, Packages, About, Check My Date
+2. Hero: "Photographs that feel like a memory, not a pose."
+3. Gallery: grid asimetris, 6-8 foto
+4. About: cerita singkat + 1 foto
+5. Packages: Portrait $180, Couple $320, Brand Story $550
+6. Process: Inquire, Shoot, Receive
+7. Booking form: nama, email, tanggal, jenis sesi, budget, cerita
+8. Footer: email, Instagram, copyright

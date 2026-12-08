@@ -1,0 +1,23 @@
+:root {
+     --bg-color: #F3EFE6;
+     --ink-color: #1F1D1A;
+     --accent-color: #5C6650;
+     --button-color: #B9795A;
+
+     --headline-font-family: "Cormorant Garamond";
+     --sub-headline-font-family: "Cormorant Garamond";
+     --body-font-family: "DM Sans";
+     --headline-font-size: 48px;
+     --sub-headline-font-size: 30px;
+     --body-font-size: 18px;
+
+     --space-xxs: 4px;
+     --space-xs: 8px;
+     --space-sm: 16px;
+     --space-md: 24px;
+     --space-lg: 32px;
+     --space-xl: 64px;
+     --space-xxl: 128px;
+
+     --header-height: 80px;
+}
